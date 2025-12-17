@@ -30,7 +30,7 @@ console.log(movie)
               <p><strong>Release Date:</strong> {movie.releasedate}</p>
               <p className="mb-3"><strong>Synopsis:</strong> {movie.description}</p>
 
-              <h3 className="text-success fw-bold">Ticket: ₹{movie.ticketprice}</h3>
+              <h3 className="text-success fw-bold">Ticket : ₹{movie.ticketprice}</h3>
               <Button variant="contained" color="primary" className="btn btn-primary mt-3" onClick={() => naviagate(`/theatres/${movie._id}`)}>Add to Cart</Button>
             </div>
 

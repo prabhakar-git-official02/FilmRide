@@ -130,7 +130,7 @@ console.log(store)
             ))}
           </p>
 
-          <p>💰 Total Price: {TotalPrice}</p>
+          <p>💰 Total Price : ₹{TotalPrice}</p>
 
           <Button
           variant="contained"
