@@ -10,6 +10,7 @@ function Carousal() {
   const selectedMovies = getMovies.filter((item) => item.id === 2 || item.id === 4 || item.id === 8)
 
   const imgArr = ['sherlock (1).jpg','spiderman (1).jpg','avatar(1).jpg']
+  const videoLink = ["https://www.youtube.com/watch?v=iKUzhzustok","https://www.youtube.com/watch?v=t06RUxPbp_c","https://www.youtube.com/watch?v=d9MyW72ELq0"]
   return(
     <>
       <div
@@ -19,7 +20,7 @@ function Carousal() {
       >
 
         {/* Indicators */}
-        <div className="carousel-indicators">
+        <div className="carousel-indicators ">
           <button type="button" data-bs-target="#demo" data-bs-slide-to="0" className="active"></button>
           <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
           <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
@@ -33,22 +34,34 @@ function Carousal() {
             <img src={`${imgArr[index]}`} alt="carousal-image" className="d-block carousel-img" />
             <div className="carousel-overlay"></div>
 
-            <div className=" carousel-caption custom-caption">
-              <div >
-              <h1>{item.title}</h1>
+            <div className={`carousel-caption custom-caption`}>
+              <div>
+              <h1 >{item.title}</h1>
               <p>Action • Thriller • 2h 45m</p>
+              
+   <a
+      href={`${videoLink[index]}`}
+      target="_blank"
+      rel="noreferrer"
+      className="play-btn "
+    >
+      <span className="play-icon fs-5" >▶</span>
+      <span className="play-text fs-5">Play Trailer</span>
+    </a>
+    <br></br>
+
               <Button variant="contained" color="success" className="btn btn-success btn-sm" onClick={() => navigate(`/desc/${item._id}`)}>Book Now</Button>
               </div>
             </div>
           </div>))}
 
         {/* Controls */}
-        <button className="carousel-control-prev"  type="button" data-bs-target="#demo" data-bs-slide="prev">
-          <span className="carousel-control-prev-icon mb-own"></span>
+        <button className="carousel-control-prev "  type="button" data-bs-target="#demo" data-bs-slide="prev">
+          <span className="carousel-control-prev-icon mb-left"></span>
         </button>
 
-        <button className="carousel-control-next mb-own" type="button" data-bs-target="#demo" data-bs-slide="next">
-          <span className="carousel-control-next-icon"></span>
+        <button className="carousel-control-next " type="button" data-bs-target="#demo" data-bs-slide="next">
+          <span className="carousel-control-next-icon mb-right"></span>
         </button>
       </div>
     </div>
@@ -56,9 +69,34 @@ function Carousal() {
       <style>
         {`
 
-        .mb-own {
-        margin-bottom : 6rem;
+        .mb-left{
+        margin-bottom : 10rem;
         }
+
+        .mb-right{
+         margin-bottom : 10rem;
+        }
+
+        .play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+box-shadow : none;
+  color: #fff;
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: transform 0.3s ease;
+}
+
+.play-icon {
+  font-size: 15px;
+}
+
+
+
 
         /* Carousel main container */
 .movie-carousel {
@@ -74,8 +112,11 @@ function Carousal() {
 }
 
 /* Dark overlay for text visibility */
+
+
 .carousel-overlay {
   position: absolute;
+  
   inset: 0;
   background: linear-gradient(
     to right,
@@ -86,11 +127,17 @@ function Carousal() {
   z-index: 1;
 }
 
+.custom-caption h1 {
+  padding-top: 25px;
+}
+
+
+
 /* Caption positioning */
 .custom-caption {
   position: absolute;
   left: 5%;
-  bottom: 10%;
+bottom : 10%;
   text-align: left;
   z-index: 2;
   animation: fadeUp 1.2s ease-in-out;

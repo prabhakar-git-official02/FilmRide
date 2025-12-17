@@ -115,7 +115,7 @@ console.log(store)
 
         {/* Content */}
         <div className="col-12 col-md-7">
-          <h2 className="mb-2">🎬 Movie: {movie.title}</h2>
+          <h2 className="mb-2">🎬 Movie : {movie.title}</h2>
           <p className="mb-2">🎥 Director: {movie.director}</p>
           <p className="mb-2">🏛️ Theatre: {selectedTheatre}</p>
           <p className="mb-2">⏰ Time: {selectedTime}</p>
