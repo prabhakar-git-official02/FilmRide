@@ -36,7 +36,6 @@ export default function Navbar({ search, setSearch }) {
             } mx-3`}
             style={{ cursor: "pointer", flexGrow: 300 }}
           >
-            
             Film Ride
           </h1>
           
@@ -56,22 +55,37 @@ export default function Navbar({ search, setSearch }) {
             ></span>
           </Button>
 
-          {/* Links + Search */}
-          <div className="collapse navbar-collapse mx-lg-4 mx-md-4 mx-sm-4" id="navbarNav">
-            <ul className="navbar-nav  me-auto mb-2 mb-lg-0">
-              <li className="nav-item ">
-                <Link className={`nav-link custom-link  ${scrolled? 'text-light' : 'text-dark'}`} to="/">
-                 <HomeIcon fontSize="large" />
-                </Link>
-              </li>
 
-              <li className="nav-item">
-                <Link className={`nav-link custom-link ${scrolled? 'text-light' : 'text-dark'}`} to="/storecard">
-                <PostAddIcon fontSize="large"/>
-                </Link>
-              </li>
+          {/* Links + Search */}
+          <div className="collapse navbar-collapse  mx-lg-4 mx-md-4 mx-sm-4" id="navbarNav">
+            <ul className="navbar-nav   me-auto mb-2  mb-lg-0">
+<li className="nav-item">
+  <Link
+    className={`nav-link custom-link d-inline-flex align-items-center gap-2 ${
+      scrolled ? "text-light" : "text-dark"
+    }`}
+    to="/"
+  >
+    <HomeIcon sx={{ fontSize: 30 }} />
+    <span className="fw-semibold fs-5">Home</span>
+  </Link>
+</li>
+
+<li className="nav-item">
+  <Link
+    className={`nav-link custom-link d-inline-flex align-items-center gap-2 ${
+      scrolled ? "text-light" : "text-dark"
+    }`}
+    to="/storecard"
+  >
+    <PostAddIcon sx={{ fontSize: 30 }} />
+    <span className="fw-semibold fs-5">Summary</span>
+  </Link>
+</li>
+
+
             </ul>
-             {localStorage.getItem('googleToken') ? <Button variant="contained" color="error" onClick={logout} className="btn btn-danger">LogOut</Button> : <Button variant="contained" color="primary" onClick={() => navigate('/login')} className="btn btn-primary">Login</Button>}
+             {localStorage.getItem('googleToken') ? <Button variant="contained" color="error" onClick={logout} className="btn btn-danger mx-3 mx-sm-2">LogOut</Button> : <Button variant="contained" color="primary" onClick={() => navigate('/login')} className="btn btn-primary mx-3 mx-sm-2">Login</Button>}
           </div>
 
         </div>

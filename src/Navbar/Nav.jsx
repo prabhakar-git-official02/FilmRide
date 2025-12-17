@@ -60,10 +60,10 @@ export default function Navbar({ search, setSearch }) {
               <li className="nav-item  d-flex justify-content-sm-start">
                 <Link
                   to="/storecard"
-                  className={`nav-link checkout-pill w-sm-50 w-md-100  p-2 p-sm-1 mx-2 mx-md-0 mx-lg-0 text-center mt-1 ${scrolled ? "dark" : "light"
+                  className={`nav-link checkout-pill w-sm-50 w-md-100  p-2 p-sm-2 mx-2 mx-md-0 mx-lg-0 text-center mt-1 ${scrolled ? "dark" : "light"
                     }`}
                 >
-                  Order Summary
+                  Booking Summary
                 </Link>
               </li>
             </ul>
