@@ -9,7 +9,7 @@ function Carousal() {
 
   const selectedMovies = getMovies.filter((item) => item.id === 2 || item.id === 4 || item.id === 8)
 
-  const imgArr = ['sherlock (1).jpg','spiderman (1).jpg','avatarNew.jpg']
+  const imgArr = ['sherlock (1).jpg','spiderman (1).jpg','avatar(1).jpg']
   return(
     <>
       <div
