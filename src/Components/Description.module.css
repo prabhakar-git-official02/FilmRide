@@ -1,0 +1,19 @@
+.cardCustom {
+  background: #ffffff;
+  border-radius: 20px;
+}
+
+.descmt{
+  margin : 4rem 1rem !important; 
+}
+
+.movieImg {
+  width: 100%;
+  max-width: 330px;
+  height: auto;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+
+

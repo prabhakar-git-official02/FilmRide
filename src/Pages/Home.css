@@ -1,0 +1,109 @@
+.home-wrapper {
+  background: #0b0b14;
+  color: white;
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+/* Section Title */
+.section-title {
+  font-size: 28px;
+  margin: 20px 0 10px 10px;
+  font-weight: bold;
+}
+
+/* Use FULL responsive grid */
+.movie-grid {
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+}
+
+/* Movie Card */
+.movie-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+ 
+  padding: 10px;
+  transition: 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.15);
+  overflow: hidden; /* 🔥 IMPORTANT */
+}
+
+.movie-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, 1fr); /* mobile default */
+}
+
+/* Tablet */
+@media (min-width: 577px) {
+  .movie-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 993px) {
+  .movie-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+
+/* MOBILE FIRST */
+.movie-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2/3; /* maintain poster ratio */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* SMALL PHONES */
+@media (max-width: 375px) {
+  .movie-img {
+    aspect-ratio: 2/3;
+  }
+}
+
+/* TABLET */
+@media (min-width: 576px) {
+  .movie-img {
+    aspect-ratio: 2/3;
+  }
+}
+
+/* LAPTOP / DESKTOP */
+@media (min-width: 992px) {
+  .movie-img {
+    aspect-ratio: 2/3;
+  }
+}
+
+/* LARGE 4K */
+@media (min-width: 2560px) {
+  .movie-img {
+    aspect-ratio: 2/3;
+  }
+}
+
+
+
+.movie-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 255, 255, 0.35);
+}
+
+/* Image */
+
+
+/* Movie Title */
+.movie-title {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
