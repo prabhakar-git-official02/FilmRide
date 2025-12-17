@@ -36,7 +36,8 @@ function App() {
           <Route path="/storecard/" element = {<PrivateRoute><StoreCard/></PrivateRoute>}/>
           <Route path = "/payment/" element = {<PrivateRoute><PaymentPage/></PrivateRoute>}/>
         </Routes>
-      </Provider>   
+      </Provider>  
+   
   );
 }
 

@@ -4,8 +4,6 @@ import { useNavigate } from "react-router-dom";
 import './Home.css'
 import Nav from '../Navbar/Nav.jsx';
 import Carousal from '../Components/Carousal.jsx'
-
-
 import { useState } from "react";
 
 
@@ -54,7 +52,7 @@ function Home(){
     </div>
     <p className="text-center display-6 m-5">Lights off. World pause. Your movie begins.</p>
  <div className="container-fluid" >
-<div className="bg-dark rounded p-4">
+<div className="bg-dark rounded p-4 mb-4">
 {/* ---- All Movies ---- */}
 {AllMovies.some(item =>
   item.title.toLowerCase().includes(search.toLowerCase())
@@ -113,7 +111,7 @@ function Home(){
 )}
 
 
-<div className={`movie-grid p-0 p-xl-4 p-lg-4 p-md-3 mt-4 mt-lg-0 mt-md-0`}>
+<div className={`movie-grid p-0 p-xl-4 p-lg-4 p-md-3 mt-4 mt-lg-0 mt-md-0 `}>
   {UpMovie.length!==0?(UpMovie.map(item => (
       <div className="movie-card  h-100" key={item._id}
            onClick={() => navigate(`/desc/${item._id}`)}>
@@ -123,9 +121,9 @@ function Home(){
     ))):null
    }
 </div>
+</div>
+</div>
 
-</div>
-</div>
 
         </>
     )
