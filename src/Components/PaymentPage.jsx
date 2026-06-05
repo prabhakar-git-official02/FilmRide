@@ -1,12 +1,11 @@
 import { useState } from "react";
 import { useLocation } from "react-router-dom";
-import SideNav from '../Navbar/SideNav'
 function Payment() {
   const location = useLocation();
 
-  const [CartMovies, setCartMovies] = useState([location.state]);
-  const [handlingFees, setHandling] = useState(20.7);
-  const [gatewayCharge, setGateway] = useState(16.74);
+  const [CartMovies] = useState([location.state]);
+  const [handlingFees] = useState(20.7);
+  const [gatewayCharge] = useState(16.74);
 
   return (
     <>

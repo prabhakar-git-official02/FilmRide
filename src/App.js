@@ -13,7 +13,6 @@ import TenPm from './Seats Page/TenPm.jsx'
 import SaveCard from "./Components/SaveCard.jsx";
 import StoreCard from "./Components/StoreCard.jsx";
 import Login from "./Pages/Login.jsx"
- import {Link} from "react-router-dom"
 import PrivateRoute from "./PrivateRoute.jsx";
 import PaymentPage from './Components/PaymentPage.jsx'
 

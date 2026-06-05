@@ -1,4 +1,4 @@
-import { useContext ,useState} from "react";
+import { useContext} from "react";
 import { MyContext } from "../Provider";
 import { useParams, useNavigate } from "react-router-dom";
 import styles from "./TheatreList.module.css";
